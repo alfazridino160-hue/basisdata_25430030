@@ -16,7 +16,9 @@ START TRANSACTION;
 INSERT INTO petugas (id_petugas, kode_petugas, nama_petugas) VALUES
   (1, 'P-01', 'Sekar Wulandari'),
   (2, 'P-02', 'Bagas Pranoto'),
-  (3, 'P-03', 'Nirmala Hapsari');
+  (3, 'P-03', 'Nirmala Hapsari'),
+  (4, 'P-04', 'Wisnu Adiprana'),
+  (5, 'P-05', 'Kinanti Rahayu');
 
 INSERT INTO anggota (id_anggota, no_anggota, nama_anggota, jenis_anggota, no_hp_anggota, status_aktif) VALUES
   (1, '1001', 'Alya Kirana', 'mahasiswa', '08120000001', 'aktif'),
